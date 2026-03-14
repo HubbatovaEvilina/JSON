@@ -1,0 +1,50 @@
+[2026-03-14 09:57:24] INFO: Попытка чтения JSON файла: students.json
+[2026-03-14 09:57:24] INFO: JSON файл успешно прочитан: 2 записей
+[2026-03-14 09:57:24] INFO: Попытка чтения CSV файла: grades.csv
+[2026-03-14 09:57:24] ERROR: Файл не найден: grades.csv
+[2026-03-14 09:57:24] INFO: Попытка чтения JSON файла: ne_sushestvuet.json
+[2026-03-14 09:57:24] ERROR: Файл не найден: ne_sushestvuet.json
+[2026-03-14 09:57:24] INFO: Попытка чтения JSON файла: broken.json
+[2026-03-14 09:57:24] ERROR: Ошибка формата JSON: Illegal trailing comma before end of object: line 5 column 16 (char 61)
+[2026-03-14 09:57:24] INFO: Попытка записи в JSON файл: /system/test.json
+[2026-03-14 09:57:24] ERROR: Ошибка при записи JSON: [Errno 2] No such file or directory: '/system/test.json'
+[2026-03-14 09:57:24] INFO: Попытка чтения CSV файла: students.json
+[2026-03-14 09:57:24] INFO: CSV файл прочитан: 38 строк данных
+[2026-03-14 09:57:24] INFO: Попытка записи в JSON файл: test_output.json
+[2026-03-14 09:57:24] INFO: Данные успешно записаны в test_output.json
+[2026-03-14 09:57:24] INFO: Попытка записи в CSV файл: test_output.csv
+[2026-03-14 09:57:24] INFO: Данные успешно записаны в test_output.csv
+[2026-03-14 10:03:37] INFO: Попытка чтения JSON файла: students.json
+[2026-03-14 10:03:37] INFO: JSON файл успешно прочитан: 2 записей
+[2026-03-14 10:03:37] INFO: Попытка чтения CSV файла: grades.csv
+[2026-03-14 10:03:37] INFO: CSV файл прочитан: 5 строк данных
+[2026-03-14 10:03:37] INFO: Попытка чтения JSON файла: ne_sushestvuet.json
+[2026-03-14 10:03:37] ERROR: Файл не найден: ne_sushestvuet.json
+[2026-03-14 10:03:37] INFO: Попытка чтения JSON файла: broken.json
+[2026-03-14 10:03:37] ERROR: Ошибка формата JSON: Illegal trailing comma before end of object: line 5 column 16 (char 61)
+[2026-03-14 10:03:37] INFO: Попытка записи в JSON файл: /system/test.json
+[2026-03-14 10:03:37] ERROR: Ошибка при записи JSON: [Errno 2] No such file or directory: '/system/test.json'
+[2026-03-14 10:03:37] INFO: Попытка чтения CSV файла: students.json
+[2026-03-14 10:03:37] INFO: CSV файл прочитан: 38 строк данных
+[2026-03-14 10:03:37] INFO: Попытка записи в JSON файл: test_output.json
+[2026-03-14 10:03:37] INFO: Данные успешно записаны в test_output.json
+[2026-03-14 10:03:37] INFO: Попытка записи в CSV файл: test_output.csv
+[2026-03-14 10:03:37] INFO: Данные успешно записаны в test_output.csv
+[2026-03-14 10:10:05] INFO: Попытка чтения JSON файла: students.json
+[2026-03-14 10:10:05] INFO: JSON файл успешно прочитан: 2 записей
+[2026-03-14 10:10:05] INFO: Попытка чтения CSV файла: grades.csv
+[2026-03-14 10:10:05] INFO: CSV файл прочитан: 5 строк данных
+[2026-03-14 10:10:05] INFO: Попытка чтения JSON файла: ne_sushestvuet.json
+[2026-03-14 10:10:05] ERROR: Файл не найден: ne_sushestvuet.json
+[2026-03-14 10:10:05] INFO: Попытка чтения JSON файла: broken.json
+[2026-03-14 10:10:05] ERROR: Ошибка формата JSON: Illegal trailing comma before end of object: line 5 column 16 (char 61)
+[2026-03-14 10:10:05] INFO: Попытка записи в JSON файл: /system/test.json
+[2026-03-14 10:10:05] ERROR: Ошибка при записи JSON: [Errno 2] No such file or directory: '/system/test.json'
+[2026-03-14 10:10:05] INFO: Попытка чтения CSV файла: students.json
+[2026-03-14 10:10:05] INFO: CSV файл прочитан: 38 строк данных
+[2026-03-14 10:10:05] INFO: Попытка записи в JSON файл: test_output.json
+[2026-03-14 10:10:05] INFO: Данные успешно записаны в test_output.json
+[2026-03-14 10:10:05] INFO: Попытка записи в CSV файл: test_output.csv
+[2026-03-14 10:10:05] INFO: Данные успешно записаны в test_output.csv
+[2026-03-14 10:11:56] INFO: Попытка чтения JSON файла: brocken
+[2026-03-14 10:11:56] ERROR: Файл не найден: brocken
